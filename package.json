@@ -1,0 +1,40 @@
+{
+  "name": "scanl-ts",
+  "version": "0.1.0",
+  "description": "Clean-room PostgreSQL SQL lexer, statement splitter, literal decoder and DO block analyzer, written from the public scan.l lexical rules. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mateo Cafferata",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "scanl": "src/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./scanner": "./src/scanner.mjs",
+    "./splitter": "./src/splitter.mjs",
+    "./do-analyzer": "./src/do-analyzer.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "FAILURE_MODES.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/scanl.test.mjs",
+    "bench": "node tests/bench.mjs",
+    "mutation-test": "node tests/mutation-test.mjs"
+  },
+  "keywords": [
+    "postgresql",
+    "sql",
+    "lexer",
+    "tokenizer",
+    "statement-splitter",
+    "dollar-quoting",
+    "plpgsql"
+  ]
+}
